@@ -1,0 +1,2 @@
+const supabaseUrl = "https://pntzuitgqlwobliiwpuw.supabase.co"//process.env.REACT_APP_SUPABASE_URL || 'YOUR_SUPABASE_URL'
+const supabaseAnonKey = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InBudHp1aXRncWx3b2JsaWl3cHV3Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTMwMjQxNTYsImV4cCI6MjA2ODYwMDE1Nn0.H-Q4gXFGiwWj_maXWstfftHrwYQMISr3lz4-FLfTuDE"//process.env.REACT_APP_SUPABASE_ANON_KEY || 'YOUR_SUPABASE_ANON_KEY'
